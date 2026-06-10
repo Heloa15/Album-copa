@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Álbum da Copa Digital</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link rel="stylesheet"
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+
+<body>
+
+<section id="auth-screen">
+
+<div class="auth-box">
+
+<div class="logo">
+<i class="fas fa-futbol"></i>
+<h1>Álbum da Copa Digital</h1>
+<p>Colecione suas figurinhas favoritas</p>
+</div>
+
+<input
+id="auth-email"
+type="email"
+placeholder="Seu e-mail">
+
+<input
+id="auth-senha"
+type="password"
+placeholder="Sua senha">
+
+<button id="btn-login">
+Entrar
+</button>
+
+<button id="btn-cadastro">
+Criar Conta
+</button>
+
+<div class="divider">
+<span>ou</span>
+</div>
+
+<button id="btn-google">
+<i class="fab fa-google"></i>
+Entrar com Google
+</button>
+
+</div>
+
+</section>
+
+<section id="dashboard-screen" class="hidden">
+
+<header class="topbar">
+
+<h1>⚽ Álbum da Copa</h1>
+
+<div class="user-area">
+
+<span id="user-display-name"></span>
+
+<button id="btn-logout">
+Sair
+</button>
+
+</div>
+
+</header>
+
+<div class="painel">
+
+<aside class="cadastro-card">
+
+<h2>Nova Figurinha</h2>
+
+<input
+id="jogador-nome"
+type="text"
+placeholder="Nome do jogador">
+
+<input
+id="jogador-time"
+type="text"
+placeholder="Time">
+
+<input
+id="jogador-pais"
+type="text"
+placeholder="País">
+
+<input
+id="jogador-camisa"
+type="number"
+placeholder="Número da camisa">
+
+<select id="jogador-posicao">
+
+<option value="">Posição</option>
+<option>Goleiro</option>
+<option>Zagueiro</option>
+<option>Lateral</option>
+<option>Volante</option>
+<option>Meio-campista</option>
+<option>Atacante</option>
+
+</select>
+
+<input
+id="jogador-imagem"
+type="text"
+placeholder="URL da imagem">
+
+<button id="btn-cadastrar">
+Adicionar Figurinha
+</button>
+
+</aside>
+
+<main class="album-area">
+
+<div class="album-header">
+
+<h2>Figurinhas Cadastradas</h2>
+
+<input
+id="pesquisa-jogador"
+type="text"
+placeholder="Pesquisar jogador">
+
+</div>
+
+<div
+id="figurinha-grid"
+class="figurinha-grid">
+
+</div>
+
+</main>
+
+</div>
+
+</section>
+
+<script type="module" src="script.js"></script>
+
+</body>
+</html>
